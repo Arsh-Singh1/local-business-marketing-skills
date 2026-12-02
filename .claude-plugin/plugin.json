@@ -1,0 +1,10 @@
+{
+  "name": "local-business-marketing-skills",
+  "version": "1.0.0",
+  "description": "Local business marketing skills: Google Business Profile, Google reviews, review replies, local SEO audit, landing page audit, local Google Ads, lead follow-up, competitor analysis, customer reactivation. By ApsteQ.",
+  "author": { "name": "ApsteQ (Arsh Singh)", "url": "https://apsteq.com" },
+  "homepage": "https://apsteq.com",
+  "repository": "https://github.com/Arsh-Singh1/local-business-marketing-skills",
+  "license": "MIT",
+  "keywords": ["local-seo", "google-business-profile", "google-reviews", "local-marketing", "landing-page", "claude-skills", "agent-skills"]
+}

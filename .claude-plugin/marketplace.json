@@ -1,0 +1,18 @@
+{
+  "name": "local-business-marketing-skills",
+  "owner": {
+    "name": "ApsteQ (Arsh Singh)",
+    "url": "https://apsteq.com"
+  },
+  "metadata": {
+    "description": "Free local business marketing skills for Claude Code, Codex and AI agents: Google Business Profile, Google reviews, review replies, local SEO audit, landing page audit, local Google Ads, lead follow-up, competitor analysis and customer reactivation",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "local-business-marketing-skills",
+      "description": "10 local marketing skills for clinics, salons, gyms, trades, restaurants and law firms: Google Business Profile, more Google reviews, review replies, local SEO audit, a mobile landing page test, Google Ads plan, lead follow-up, competitor analysis and win-back campaigns. No API keys. By ApsteQ.",
+      "source": "./"
+    }
+  ]
+}
