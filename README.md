@@ -1,6 +1,6 @@
 # Local Business Marketing Skills for Claude Code, Codex and AI agents
 
-**Free local marketing skills that turn your AI agent into a marketer for your clinic, salon, gym, restaurant, law firm or trade business.** Rank in Google Maps, get more Google reviews and answer them well, fix local SEO, test your landing page on real phone sizes, plan Google Ads, stop losing enquiries, size up competitors and win back past customers.
+**10 free local marketing skills that turn your AI agent into a marketer for your clinic, salon, gym, restaurant, law firm or trade business.** Rank in Google Maps, get more Google reviews and answer them well, fix local SEO, test your landing page on real phone sizes, plan Google Ads, stop losing enquiries, size up competitors and win back past customers.
 
 Built by [ApsteQ](https://apsteq.com), a marketing agency, from the playbook we use with local businesses such as dental clinics. Made by [Arsh Singh](https://github.com/Arsh-Singh1).
 
@@ -57,6 +57,24 @@ Then, for example:
 | [lead-follow-up](skills/lead-follow-up) | Response times, call scripts and text templates so enquiries turn into bookings | "We keep missing calls" |
 | [local-competitor-analysis](skills/local-competitor-analysis) | You vs the top 3 in the map pack, and where you can win | "Why do they rank above me?" |
 | [customer-reactivation](skills/customer-reactivation) | Win-back emails and texts for past customers, with consent rules | "Bring back old patients" |
+
+## Use one skill by name
+
+You don't have to remember names: ask in plain English and your agent picks the right skill. To call one directly:
+
+| Where | How |
+|---|---|
+| Claude Code (installed with `npx skills` or by hand) | Type `/google-reviews`, or say "Use the google-reviews skill" |
+| Claude Code (installed as a plugin) | Type `/local-business-marketing-skills:google-reviews` |
+| Codex, Cursor, Gemini CLI and others | Say "Use the google-reviews skill" |
+
+Example: *"Use the google-reviews skill. Help me get more Google reviews for my salon"*
+
+**Want only one skill?** Install just that one:
+```bash
+npx skills add Arsh-Singh1/local-business-marketing-skills --skill google-reviews
+```
+Add `-g` to install it for every project on your computer, or `--list` to see all 10 skills first.
 
 ## The two checks
 
